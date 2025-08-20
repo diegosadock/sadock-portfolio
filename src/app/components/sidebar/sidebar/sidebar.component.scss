@@ -1,0 +1,89 @@
+.profile-section {
+  .card {
+    border-radius: 0.75rem;
+    padding: 1rem;
+    transition: background-color 0.3s, color 0.3s;
+    background-color: var(--card-background);
+    color: var(--text-color);
+  }
+
+  .section-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+    letter-spacing: 0.5px;
+  }
+
+  .stack-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    .stack-pill {
+      padding: 0.35rem 0.6rem;
+      border-radius: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #fff;
+      text-align: center;
+      transition: transform 0.2s;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+  .list-conquistas {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.25rem 0;
+      font-size: 0.875rem;
+
+      .icon {
+        font-size: 1.1rem;
+      }
+    }
+  }
+
+  .about-text {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+  }
+
+  .download-cv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: darken(#0d6efd, 10%);
+    }
+  }
+  
+}
+
+.badge-tech-java { background-color: #f89820; }
+  .badge-tech-spring { background-color: #6db33f; }
+  .badge-tech-jpa { background-color: #007bff; }
+  .badge-tech-mysql { background-color: #4479a1; }
+  .badge-tech-docker { background-color: #2496ed; }
+  .badge-tech-angular { background-color: #dd0031; }
+  .badge-tech-git { background-color: #f1502f; }
+  .badge-tech-swagger { background-color: #85ea2d; color: #000; }
+  .badge-tech-kotlin { background-color: #7f52ff; }

@@ -1,0 +1,53 @@
+<article class="card mb-3 shadow-sm" id="projetos">
+  <div class="card-body">
+
+    <!-- Header do post -->
+    <header class="d-flex align-items-start gap-3">
+      <img *ngIf="project.image" [src]="project.image" width="40" height="40" class="rounded-2 border" alt="logo" />
+      <div class="flex-grow-1">
+        <h5 class="card-title mb-0">{{ project.title }}</h5>
+        <small class="text-muted" *ngIf="project.role || project.period">
+          <span *ngIf="project.role">{{ project.role }} • </span>{{ project.period }}
+        </small>
+
+        <!-- Badges do projeto -->
+        <div class="badges mt-1" *ngIf="project.badges?.length">
+          <span class="badge bg-warning text-dark me-1" *ngFor="let b of project.badges">{{ b }}</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Descrição do projeto -->
+    <p class="mt-3 mb-2">{{ project.description }}</p>
+
+    <!-- Tags de tecnologias -->
+    <div class="tech-tags mb-2">
+      <span
+        class="badge-tech"
+        [ngClass]="'badge-tech-' + t.toLowerCase()"
+        *ngFor="let t of project.tech"
+      >
+        <i *ngIf="t==='Java'" class="fa-brands fa-java me-1"></i>
+        <i *ngIf="t==='Angular'" class="fa-brands fa-angular me-1"></i>
+        <i *ngIf="t==='Docker'" class="fa-brands fa-docker me-1"></i>
+        {{ t }}
+      </span>
+    </div>
+
+    <!-- Link relacionado -->
+    <a *ngIf="project.link" [href]="project.link" target="_blank" class="link-related">
+      <i class="fa-solid fa-link me-1"></i> Link relacionado
+    </a>
+
+    <!-- Ações do post -->
+    <div class="post-actions d-flex gap-3 mt-3">
+      <button class="btn-like" (click)="likeProject()">
+        <i class="fa-regular fa-heart"></i> {{ likes }}
+      </button>
+      <button class="btn-comment" (click)="commentProject()">
+        <i class="fa-regular fa-comment"></i> {{ comments }}
+      </button>
+    </div>
+
+  </div>
+</article>

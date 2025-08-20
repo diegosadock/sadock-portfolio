@@ -1,0 +1,96 @@
+/* Container de ações do post */
+.actions, .post-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+
+  button {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.35rem 0.7rem;
+    font-weight: bold;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, transform 0.15s;
+    font-size: 0.875rem;
+
+    &.btn-like {
+      color: var(--like-color);
+      background-color: rgba(224, 36, 94, 0.1);
+
+      &:hover {
+        background-color: rgba(224, 36, 94, 0.25);
+        transform: scale(1.05);
+      }
+    }
+
+    &.btn-comment {
+      color: var(--comment-color);
+      background-color: rgba(29, 161, 242, 0.1);
+
+      &:hover {
+        background-color: rgba(29, 161, 242, 0.25);
+        transform: scale(1.05);
+      }
+    }
+
+    i {
+      font-size: 1rem;
+    }
+  }
+}
+
+/* Badges de tecnologias */
+.badge-tech {
+  padding: 0.25rem 0.5rem;
+  margin-right: 0.25rem;
+  font-size: 0.75rem;
+  border-radius: 0.25rem;
+  font-weight: 500;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.badge-tech-java { background-color: #f89820; color: #fff; }
+.badge-tech-spring { background-color: #6db33f; color: #fff; }
+.badge-tech-angular { background-color: #dd0031; color: #fff; }
+.badge-tech-mysql { background-color: #4479a1; color: #fff; }
+.badge-tech-docker { background-color: #2496ed; color: #fff; }
+.badge-tech-jwt { background-color: #f1c40f; color: #000; }
+.badge-tech-kotlin { background-color: #0095d5; color: #fff; }
+.badge-tech-git { background-color: #f1502f; color: #fff; }
+.badge-tech-swagger { background-color: #85ea2d; color: #000; }
+.badge-tech-firebase { background-color: #ffca28; color: #000; }
+.badge-tech-typescript { background-color: #3178c6; color: #fff; }
+.badge-tech-html { background-color: #e44d26; color: #fff; }
+.badge-tech-css { background-color: #264de4; color: #fff; }
+.badge-tech-jpa { background-color: #1f384b; color: #fff; }
+.badge-tech-spigot { background-color: #9c2810; color: #fff; }
+.badge-tech-paper { background-color: #34cf63; color: #fff; }
+.badge-tech-waterfall { background-color: #253592; color: #ffffff; }
+
+
+/* Link relacionado */
+a.link-related {
+  color: #0d6efd;
+  text-decoration: underline;
+  transition: color 0.3s;
+
+  &:hover {
+    color: #0d6efd;
+    opacity: 0.85; /* escurece um pouco no hover */
+  }
+}
+
+/* Dark mode */
+body.theme-dark {
+  a.link-related {
+    color: #0d6efd;
+    opacity: 0.9;
+  }
+}
+
